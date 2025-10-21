@@ -41,6 +41,29 @@ export function moveAttributes(from, to, attributes) {
   });
 }
 
+function createHeroBlock() {
+  const container = document.querySelector('.default-content-wrapper');
+  if (!container) return;
+
+  const picture = container.querySelector('picture');
+  const heading = container.querySelector('h1');
+
+  // Create hero block
+  const heroBlock = document.createElement('div');
+  heroBlock.classList.add('hero');
+
+  // Move elements into hero block
+  heroBlock.appendChild(picture.cloneNode(true));
+  heroBlock.appendChild(heading.cloneNode(true));
+
+  // Insert hero block before existing content
+  container.parentNode.insertBefore(heroBlock, container);
+
+  // Remove original elements
+  picture.remove();
+  heading.remove();
+}
+
 function whatBlockIsThis(element) {
   let currentElement = element;
 
@@ -184,7 +207,7 @@ export async function fetchLanguagePlaceholders() {
  */
 function buildAutoBlocks() {
   try {
-    // TODO: add auto block, if needed
+      createHeroBlock();
   } catch (error) {
     // eslint-disable-next-line no-console
     console.error('Auto Blocking failed', error);

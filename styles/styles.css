@@ -29,7 +29,7 @@
   --light-color: var(--brand-light-color, #dcdcdc);
   --text-color: var(--brand-text-color, #131313);
   --text-light: var(--brand-light-text-color, #fff);
-  --text-disabled:rgb(113 113 113);
+  --text-disabled: rgb(113 113 113);
   --link-color: var(--brand-link-color, #131313);
   --link-hover-color: var(--brand-link-hover-color, #ffc719);
   --main-accent-color: var(--brand-theme-color, #ffc719);
@@ -105,7 +105,7 @@
   src: local('Arial');
 }
 
-@media (width >= 900px) {
+@media (width >=900px) {
   :root {
     /* body sizes */
     --body-font-size-m: 18px;
@@ -127,7 +127,7 @@
   Tab: 768px - 1023px
   Mobile: <= 767px
 */
-@media (width >= 768px) {
+@media (width >=768px) {
   :root {
     /** Measuring impact card paragraph variables **/
     --body-indicator-paragraph: 12px;
@@ -208,7 +208,7 @@
   }
 }
 
-@media (width >= 1024px) {
+@media (width >=1024px) {
   :root {
     /** Measuring impact card paragraph variables **/
     --body-indicator-paragraph: 12px;
@@ -408,7 +408,7 @@ pre {
   white-space: pre;
 }
 
-main > div {
+main>div {
   margin: 40px 16px;
 }
 
@@ -422,7 +422,9 @@ button {
 /* links */
 
 /* buttons */
-a, a:any-link, a.button:any-link,
+a,
+a:any-link,
+a.button:any-link,
 button {
   display: inline-block;
   padding: 0;
@@ -443,7 +445,8 @@ button {
   text-decoration: none;
 }
 
-a::after, a.button::after {
+a::after,
+a.button::after {
   font-family: 'Font Awesome 5 Solid';
   content: "\f105";
   color: var(--link-color);
@@ -517,40 +520,40 @@ main img {
 /* Image Hover Effect Shine - start */
 main picture {
   display: block;
-	position: relative;
+  position: relative;
   overflow: hidden;
 }
 
 main picture::before {
-	position: absolute;
-	top: 0;
-	left: -75%;
-	z-index: 111;
-	display: block;
-	content: '';
-	width: 50%;
-	height: 100%;
-	background: linear-gradient(left, rgb(255 255 255 / 0%) 0%, rgb(255 255 255 / 30%) 100%);
-	background: linear-gradient(to right, rgb(255 255 255 / 0%) 0%, rgb(255 255 255 / 30%) 100%);
-	transform: skewX(-25deg);
-	transform: skewX(-25deg);
+  position: absolute;
+  top: 0;
+  left: -75%;
+  z-index: 111;
+  display: block;
+  content: '';
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(left, rgb(255 255 255 / 0%) 0%, rgb(255 255 255 / 30%) 100%);
+  background: linear-gradient(to right, rgb(255 255 255 / 0%) 0%, rgb(255 255 255 / 30%) 100%);
+  transform: skewX(-25deg);
+  transform: skewX(-25deg);
 }
 
 main picture:hover::before {
-	animation: shine .75s;
-	animation: shine .75s;
+  animation: shine .75s;
+  animation: shine .75s;
 }
 
 @keyframes shine {
-	100% {
-		left: 125%;
-	}
+  100% {
+    left: 125%;
+  }
 }
 
 @keyframes shine {
-	100% {
-		left: 125%;
-	}
+  100% {
+    left: 125%;
+  }
 }
 
 /* Image Hover Effect Shine - end */
@@ -574,14 +577,12 @@ body {
 
 main {
   transform-style: preserve-3d;
-  transform-style: preserve-3d;
 }
 
 main .hero-container {
   transform: translateZ(-1px) scale(2);
-  transform: translateZ(-1px) scale(2);
   padding: 0;
-  margin: -180px 0 180px !important;
+  margin: -300px 0 180px !important;
 }
 
 main .cards-container {
@@ -589,26 +590,31 @@ main .cards-container {
   transform: translateZ(0);
 }
 
-.adobe-ue-edit header, .adobe-ue-preview header {
+.adobe-ue-edit header,
+.adobe-ue-preview header {
   position: initial;
 }
 
-.adobe-ue-edit body, .adobe-ue-preview body {
+.adobe-ue-edit body,
+.adobe-ue-preview body {
   height: initial;
   perspective: initial;
   overflow: initial;
 }
 
-.adobe-ue-edit main, .adobe-ue-preview main {
+.adobe-ue-edit main,
+.adobe-ue-preview main {
   min-height: 100px;
 }
 
-.adobe-ue-edit main .hero-container, .adobe-ue-preview main .hero-container {
+.adobe-ue-edit main .hero-container,
+.adobe-ue-preview main .hero-container {
   margin: initial !important;
   transform: initial;
 }
 
-.adobe-ue-edit main .cards-container, .adobe-ue-preview main .cards-container {
+.adobe-ue-edit main .cards-container,
+.adobe-ue-preview main .cards-container {
   transform: initial;
 }
 
@@ -617,23 +623,23 @@ main .cards-container {
 
 
 /* sections */
-main > .section {
+main>.section {
   margin: 40px 0;
   min-height: 50px;
 }
 
-main > .section > div {
+main>.section>div {
   max-width: 1200px;
   margin: auto;
   padding: 0 24px;
 }
 
-main > .section:first-of-type {
+main>.section:first-of-type {
   margin-top: 0;
 }
 
-@media (width >= 900px) {
-  main > .section > div {
+@media (width >=900px) {
+  main>.section>div {
     padding: 0 32px;
   }
 }
@@ -648,7 +654,7 @@ main .section.highlight {
 
 main .section[data-sec-spacing="section-none"] {
   padding-top: var(--spacing-none);
-  margin:0;
+  margin: 0;
 }
 
 main .section[data-sec-spacing="section-xtiny"] {
@@ -701,7 +707,7 @@ main .section[data-sec-spacing="section-xhuge"] {
 
 main .section[data-sec-spacing-bottom="section-none"] {
   padding-bottom: var(--spacing-none);
-  margin:0;
+  margin: 0;
 }
 
 main .section[data-sec-spacing-bottom="section-tiny"] {
@@ -757,7 +763,7 @@ main .section[data-sec-full-width="true"] {
   max-width: 100%;
 }
 
-main > .section[data-sec-full-width="true"] > div {
+main>.section[data-sec-full-width="true"]>div {
   max-width: 100%;
   margin: 0;
   padding: 0;
@@ -769,14 +775,14 @@ main .section.bg-default {
   background-color: var(--background-color);
 }
 
-main .section.bg-theme {  
+main .section.bg-theme {
   background-color: var(--main-accent-color);
   color: var(--text-color);
 }
 
 main .section.bg-dark {
   background-color: var(--dark-color);
-  color: var(--text-light); 
+  color: var(--text-light);
 }
 
 main .section.bg-light {
@@ -788,14 +794,14 @@ main .section.bg-light {
 
 
 /* Responsive styles- start */
-@media (width <= 1024px) {
+@media (width <=1024px) {
   :root {
     /* Adjust font sizes for mobile */
     --body-font-size-m: 18px;
     --body-font-size-s: 16px;
     --body-font-size-xs: 14px;
     --heading-font-size-xxl: 40px;
-    --heading-font-size-xl: 34px; 
+    --heading-font-size-xl: 34px;
     --heading-font-size-l: 28px;
     --heading-font-size-m: 24px;
     --heading-font-size-s: 20px;
@@ -816,7 +822,7 @@ main .section.bg-light {
 
 }
 
-@media (width <= 768px) {
+@media (width <=768px) {
   :root {
     /* Further reduce sizes for small mobile */
     --body-font-size-m: 16px;
@@ -854,8 +860,55 @@ table {
 }
 
 /* Ensure proper box sizing */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 /* Responsive styles- end */
+
+body.article {
+  .hero {
+    position: relative;
+    min-width: 100%;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+
+    picture,
+    img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background-color: black;
+    }
+
+    img {
+      object-fit: cover;
+      object-position: center center;
+      opacity: 0.5;
+    }
+
+    h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 5rem;
+      text-align: center;
+      z-index: 2;
+      margin: 0 20px;
+    }
+  }
+
+  main .section:nth-of-type(even) {
+    background-color: var(--lighter-color, #f9f9f9);
+    padding: 60px 0;
+  }
+
+
+}

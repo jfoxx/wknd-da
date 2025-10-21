@@ -346,6 +346,7 @@ header nav .nav-tools .icon-search-light  {
   color: #fff;
   font-weight: normal;
   padding-bottom: 10px;
+  display: none;
 }
 
 .search-icon {
