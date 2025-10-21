@@ -564,16 +564,7 @@ main picture:hover::before {
 
 
 /* Parallax effect - Start */
-html {
-  overflow-x: hidden;
-}
 
-body {
-  height: 100vh;
-  overflow: hidden auto;
-  perspective: 1px;
-  perspective: 1px;
-}
 
 main {
   transform-style: preserve-3d;
