@@ -1,1 +1,9 @@
 helix-importer-ui
+scripts/utils.js
+scripts/sidekick.js
+scripts/at-lsig.js
+scripts/dompurify.min.js
+scripts/blockTemplate.js
+scripts/slider.js
+scripts/scripts.js
+blocks/dynamicmedia-template/dynamicmedia-template.js
