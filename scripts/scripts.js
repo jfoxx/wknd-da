@@ -47,6 +47,10 @@ function createHeroBlock() {
 
   const picture = container.querySelector('picture');
   const heading = container.querySelector('h1');
+  const author = getMetadata('author');
+  const byline = document.createElement('p');
+  byline.classList.add('byline');
+  byline.textContent = `By ${author}`;
 
   // Create hero block
   const heroBlock = document.createElement('div');
@@ -55,6 +59,7 @@ function createHeroBlock() {
   // Move elements into hero block
   heroBlock.appendChild(picture.cloneNode(true));
   heroBlock.appendChild(heading.cloneNode(true));
+  heroBlock.appendChild(byline);
 
   // Insert hero block before existing content
   container.parentNode.insertBefore(heroBlock, container);
